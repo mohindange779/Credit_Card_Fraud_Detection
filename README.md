@@ -60,17 +60,6 @@ The dataset used in this project is the Credit Card Transactions Fraud Detection
 
 **Dataset Source:** [Kaggle - Credit Card Fraud Detection](https://www.kaggle.com/datasets/kartik2112/fraud-detection)
 
-
-**Download Instructions:**
-
-1. Visit the Kaggle dataset page.
-2. Download the dataset.
-3. Extract the downloaded archive.
-4. Create a `Dataset` folder in the project root directory.
-5. Place the following files inside it:
-   - `fraudTrain.csv`
-   - `fraudTest.csv`
-
 **Note:** Dataset CSV files are excluded from this GitHub repository because of their large file sizes. Download them separately before running the notebook.
 
 
