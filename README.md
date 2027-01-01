@@ -254,28 +254,30 @@ Both API requests returned successful HTTP responses.
 
 ## Project Structure
 
+
 ```text
-Credit_Card_Fraud_Detection/
+📦 Credit_Card_Fraud_Detection
 │
-├── app/
-│   └── main.py
+├── 📁 app
+│   └── 🐍 main.py
 │
-├── Dataset/
-│   └── (Download CSV files separately)
+├── 📁 Dataset                  (download CSV files separately)
+│   ├── 📊 fraudTest.csv
+│   └── 📊 fraudTrain.csv
 │
-├── models/
-│   ├── fraud_threshold.pkl
-│   ├── model_features.pkl
-│   ├── preprocessing_artifacts.pkl
-│   └── xgboost_fraud_model.pkl
+├── 📁 models
+│   ├── 🎯 fraud_threshold.pkl
+│   ├── 🧩 model_features.pkl
+│   ├── ⚙️ preprocessing_artifacts.pkl
+│   └── 🤖 xgboost_fraud_model.pkl
 │
-├── notebooks/
-│   ├── fraud_detection.ipynb
-│   └── xgboost_cross_validation_results.csv
+├── 📁 notebooks
+│   ├── 📓 fraud_detection.ipynb
+│   └── 📈 xgboost_cross_validation_results.csv
 │
-├── README.md
-├── requirements.txt
-└── .gitignore
+├── 🚫 .gitignore
+├── 📘 README.md
+└── 📋 requirements.txt
 ```
 
 
