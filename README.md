@@ -254,9 +254,6 @@ Both API requests returned successful HTTP responses.
 
 ## Project Structure
 
-
-## Project Structure
-
 ```text
 Credit_Card_Fraud_Detection/
 │
