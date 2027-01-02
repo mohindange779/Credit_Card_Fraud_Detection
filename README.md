@@ -184,6 +184,20 @@ The threshold of 0.75 was selected for the deployed model to balance fraud detec
 **Note:** The reported threshold comparison was performed on the test dataset. A separate validation dataset would be preferable for unbiased threshold selection.
 
 
+### Model Evaluation Visualizations
+
+#### 1. Confusion Matrix
+
+![XGBoost Confusion Matrix](images/confusion_matrix.png)
+
+#### 2. Precision, Recall and F1-Score vs Threshold
+
+![Threshold Metrics](images/threshold_metrics.png)
+
+#### 3. Overall Model Performance
+
+![Model Performance](images/model_performance.png)
+
 ## FastAPI Deployment
 
 The trained XGBoost model was deployed using FastAPI to provide real-time credit card fraud predictions through a REST API.
